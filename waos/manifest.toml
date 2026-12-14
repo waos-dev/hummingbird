@@ -1,0 +1,13 @@
+id = "waos.app/hummingbird"
+name = "Hummingbird"
+version = "0.4.5"
+description = "GPUI music player with SQLite library indexing and native WaOS audio playback."
+homepage = "https://github.com/hummingbird-player/hummingbird"
+repository = "https://github.com/waos-dev/hummingbird"
+license = "Apache-2.0"
+icon = "assets/icon.png"
+default = "main"
+
+[components.main]
+entry = "bin/hummingbird.wasm"
+presentation = "window"
